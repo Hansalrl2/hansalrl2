@@ -1,98 +1,129 @@
-<div align="center">
-  <a href="https://github.com/Hansalrl2">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&width=740&lines=whoami+%E2%86%92+Hans+(%40Hansalrl2);Full-Stack%2C+Bot+%26+Automation+Developer;Node.js+%E2%80%A2+Python+%E2%80%A2+Payment+API+%E2%80%A2+AI+Tooling;CV+Hansalrl+Digital+Cloud+(Since+2016)" alt="Typing SVG" />
-  </a>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Hansalrl2&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge" alt="Profile Views" />
-    <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/PORTAL-hansalrl.zone.id-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00f5d4" alt="Hansalrl Zone" /></a>
-    <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/WEB-ahccopytext.biz.id-0d1117?style=for-the-badge&logo=fastify&logoColor=58a6ff" alt="AHC Copytext" /></a>
-    <a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/SHOP-SociaBuzz-0d1117?style=for-the-badge&logo=buymeacoffee&logoColor=FFD166" alt="SociaBuzz" /></a>
-  </p>
-</div>
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:00F5D4,100:7B2FF7&height=210&section=header&text=hansalrl2&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Code.+Build.+Automate.+Ship.&descSize=18&descAlignY=58" alt="banner" />
+</p>
 
-### `cat ./profile.ts`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=680&lines=whoami+%E2%86%92+Hans+(%40Hansalrl2);Full-Stack%2C+Bot+%26+Automation+Developer;Node.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Rust;Founder+%40+CV+Hansalrl+Digital+Cloud+(Since+2016)" alt="typing animation" />
+</p>
+
+<p align="center">
+  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/Portal-hansalrl.zone.id-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portal" /></a>
+  <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/Web-ahccopytext.biz.id-7B2FF7?style=for-the-badge&logo=fastify&logoColor=white" alt="AHC Copytext" /></a>
+  <a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/Shop-SociaBuzz-FFD166?style=for-the-badge&logo=buymeacoffee&logoColor=0d1117" alt="SociaBuzz" /></a>
+  <a href="https://t.me/inihansal"><img src="https://img.shields.io/badge/Telegram-@inihansal-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://wa.me/628974152000"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Hansalrl2&style=for-the-badge&color=00D9FF&label=Profile+Views" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Hansalrl2?style=for-the-badge&logo=github&logoColor=white&color=181717&label=Followers" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Hansalrl2?style=for-the-badge&logo=github&logoColor=FFD166&color=181717&label=Total+Stars" alt="Total Stars" />
+</p>
+
+## `cat ./profile.ts`
 
 ```ts
-const developer = {
+const hansalrl2 = {
   alias: "Hans (@Hansalrl2)",
   organization: "CV Hansalrl Digital Cloud (Since 2016)",
-  creativeBrand: "XIHANZALIDCLIP • Creator Studio",
-  location: "Central Java, Indonesia",
-  focus: [
-    "WhatsApp & Telegram Automation Bots",
-    "Full-Stack Web & Digital Infrastructure",
-    "QRIS / Midtrans & SMM Payment APIs",
-    "Cross-Terminal Offline AI & Media Tooling"
+  creativeStudio: "XIHANZALIDCLIP • Creator Studio",
+  based: "Central Java, Indonesia",
+  role: "Full-Stack, Bot & Automation Developer",
+  stack: ["JavaScript", "TypeScript", "Node.js", "Python", "Rust", "Bash"],
+  building: [
+    "ClipForge Studio — free cross-terminal creator studio & offline AI clipper",
+    "Auto-Order WhatsApp & Telegram Bots (Baileys / Telegraf / QRIS)",
+    "Web Platforms & Digital Tools (hansalrl.zone.id & ahccopytext.biz.id)"
   ],
-  stack: {
-    languages: ["JavaScript", "TypeScript", "Python", "Bash", "HTML/CSS"],
-    backend: ["Node.js", "Express", "Baileys", "Telegraf", "Selenium"],
-    databases: ["MongoDB", "MySQL", "SQLite"],
-    infra: ["Linux", "Docker", "PM2", "Railway", "Koyeb", "Termux"]
-  },
-  websites: ["[https://hansalrl.zone.id](https://hansalrl.zone.id)", "[https://ahccopytext.biz.id](https://ahccopytext.biz.id)"],
-  status: "Shipping bots, web platforms, open-source tools & digital media."
+  learning: ["TypeScript", "Rust", "On-Device AI", "System Hardening"],
+  askMeAbout: ["WhatsApp/Telegram Bots", "Node.js", "Payment APIs", "Web Dev"],
+  motto: "learn → build → automate → ship → repeat"
 };
 ```
 
-### Tech Stack
+> 🔭 Currently shipping **[ClipForge Studio](https://github.com/Hansalrl2/clipforge-studio)** — an open-source AGPLv3 cross-terminal creator studio (Termux Android, Windows Terminal, Git Bash, macOS iTerm2, Linux Bash & iOS iSH/a-Shell) with 4K downloader, offline AI clipper suite & SHA-256 anti-recode lock.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
-  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
-  <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Railway-0d1117?style=for-the-badge&logo=railway&logoColor=FFFFFF" alt="Railway" />
-</div>
+## 🛠️ Tech Stack & Tooling
 
-### Portfolio Showcase
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,html,css,bootstrap,py,rust&theme=dark" alt="languages & frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,bash,linux,docker,git,github,githubactions,vscode,npm&theme=dark" alt="databases & devops" />
+</p>
 
-| Category | Project / Platform | Highlights & Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Open-Source Tool** | **ClipForge Studio** | AGPLv3 cross-terminal Creator Studio, Offline AI Clipper Suite & SHA-256 lock (`Node.js`, `PWA`, `FFmpeg`) | [GitHub Repo](https://github.com/Hansalrl2/clipforge-studio) |
-| **Store Automation** | **Vee Store Bot** | WhatsApp auto-order store bot, AI catalog assistant, dynamic QRIS & TOTP lock (`Node.js`, `Baileys`) | [GitHub Repo](https://github.com/Hansalrl2/veestorebot) |
-| **Web Platform** | **Hansalrl Zone** | Main digital hub, web services & API ecosystem by CV Hansalrl Digital Cloud (`Web`, `Node.js`, `API`) | [hansalrl.zone.id](https://hansalrl.zone.id/) |
-| **Web Utility** | **AHC COPYTEXT** | Fast copywriting, text formatting & digital utility web app (`Web`, `JS`, `Cloud`) | [ahccopytext.biz.id](https://ahccopytext.biz.id/) |
-| **H2H Automation** | **Prabayar H2H Bot** | Automated prepaid product data entry & H2H workflow pipeline (`Python`, `Selenium`) | [GitHub Repo](https://github.com/Hansalrl2/prabayarh2h-serpul-test) |
-| **Bot & Payment** | **Telegram SMM & QRIS Systems** | Automated Telegram order fulfillment, dynamic QRIS/Midtrans & API integrations (`Telegraf`, `Express`, `Railway`) | [Contact](https://t.me/inihansal) |
-| **Creative Studio** | **XIHANZALIDCLIP Studio** | 2D/2.5D Explainer Animation, UI Lyric Edits 60 FPS & Viral Short-Form Production (`SociaBuzz Shop`) | [SociaBuzz](https://sociabuzz.com/xihanzalidclip) |
+## 🚀 Portfolio Showcase
 
-### Engineering Log
+### Open-Source & GitHub Repositories
+
+| Project | Overview | Stack | Status |
+| :--- | :--- | :--- | :---: |
+| [**clipforge-studio**](https://github.com/Hansalrl2/clipforge-studio) | Free AGPLv3 cross-terminal creator studio — 4K downloader, 9:16 offline AI clipper suite, live Dracin player & SHA-256 integrity lock. | [https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black] [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white] | [https://img.shields.io/github/stars/Hansalrl2/clipforge-studio?style=flat-square&color=00D9FF] |
+| [**veestorebot**](https://github.com/Hansalrl2/veestorebot) | WhatsApp auto-order store bot with AI catalog assistant, dynamic QRIS payments & TOTP activation lock. | [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white] | [https://img.shields.io/github/stars/Hansalrl2/veestorebot?style=flat-square&color=00D9FF] |
+| [**chat-server**](https://github.com/Hansalrl2/chat-server) | Lightweight real-time chat server with separated client & admin authentication. | [https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black] | [https://img.shields.io/github/stars/Hansalrl2/chat-server?style=flat-square&color=00D9FF] |
+| [**prabayarh2h-serpul-test**](https://github.com/Hansalrl2/prabayarh2h-serpul-test) | Automated H2H prepaid product input & scraping pipeline. | [https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white] [https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white] | [https://img.shields.io/github/stars/Hansalrl2/prabayarh2h-serpul-test?style=flat-square&color=00D9FF] |
+| [**portofolio-base**](https://github.com/Hansalrl2/portofolio-base) | Clean minimal developer portfolio website starter template. | [https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white] | [https://img.shields.io/github/stars/Hansalrl2/portofolio-base?style=flat-square&color=00D9FF] |
+
+### Live Platforms, Systems & Creative Studio
+
+| Platform / Brand | Category | What I Built & Offer | Visit |
+| :--- | :--- | :--- | :---: |
+| **Hansalrl Zone** | Web Portal | Central web hub, digital services & API infrastructure by CV Hansalrl Digital Cloud. | [hansalrl.zone.id](https://hansalrl.zone.id/) |
+| **AHC COPYTEXT** | Web App | Fast copywriting, text formatting & everyday digital utility web platform. | [ahccopytext.biz.id](https://ahccopytext.biz.id/) |
+| **Telegram SMM & QRIS Bot** | Cloud Automation | Auto-order SMM & dynamic QRIS/Midtrans fulfillment systems deployed on Railway & Koyeb. | [t.me/inihansal](https://t.me/inihansal) |
+| **XIHANZALIDCLIP Studio** | Creative Shop | Original 2D/2.5D Explainer Animations, 60 FPS UI Lyric Edits & Viral Short-Form Production. | [SociaBuzz Shop](https://sociabuzz.com/xihanzalidclip) |
+
+## 🏆 GitHub Trophies & Telemetry
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Hansalrl2&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hansalrl2&theme=tokyonight" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hansalrl2&theme=tokyonight" alt="Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hansalrl2&theme=tokyonight" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hansalrl2&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hansalrl2&theme=tokyonight&hide_border=true&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" alt="Streak Stats" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hansalrl2&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=00D9FF&point=7B2FF7&hide_border=true&area=true" alt="Activity Graph" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<details>
+<summary><b>🗓️ Engineering Timeline (2014–Present) — klik untuk buka</b></summary>
+<br/>
 
 | Period | Milestone |
 | :--- | :--- |
-| **2014–2015** | Web development fundamentals (`HTML`, `CSS`, `JavaScript`, `Node.js`, `Express`, `MySQL`, `MongoDB`) |
+| **2014–2015** | Started web programming (`HTML`, `CSS`, `JavaScript`, `Node.js`, `Express`, `MySQL`, `MongoDB`) |
 | **2016** | Founded **CV Hansalrl Digital Cloud** & started building WhatsApp automation bots |
-| **2017–2024** | Full-stack web projects, freelance engineering, Telegram/WhatsApp ecosystems & QRIS/Midtrans gateways |
+| **2017–2024** | Full-stack web engineering, freelance projects, Telegram/WhatsApp ecosystems & QRIS/Midtrans gateways |
 | **2025–Present** | Cross-terminal offline AI tooling (`ClipForge Studio`), hardened store bots & multi-platform creator studio |
 
-### GitHub Telemetry
+</details>
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Hansalrl2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hansalrl2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
-</div>
+## 🌐 All Websites, Support & Socials
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Hansalrl2&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=58a6ff&currStreakLabel=00f5d4" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hansalrl2&bg_color=0d1117&color=c9d1d9&line=00f5d4&point=58a6ff&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-### Websites, Support & Socials
-
-<div align="center">
-  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/Hansalrl_Zone-0d1117?style=for-the-badge&logo=vercel&logoColor=00f5d4" alt="Hansalrl Zone" /></a>
-  <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/AHC_Copytext-0d1117?style=for-the-badge&logo=fastify&logoColor=58a6ff" alt="AHC Copytext" /></a>
+<p align="center">
+  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/Hansalrl_Zone-0d1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Hansalrl Zone" /></a>
+  <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/AHC_Copytext-0d1117?style=for-the-badge&logo=fastify&logoColor=7B2FF7" alt="AHC Copytext" /></a>
   <a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/SociaBuzz-0d1117?style=for-the-badge&logo=buymeacoffee&logoColor=FFD166" alt="SociaBuzz" /></a>
   <a href="https://www.youtube.com/@xihanzalidclip"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   <a href="https://www.tiktok.com/@xihanzalidclip"><img src="https://img.shields.io/badge/TikTok-0d1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok" /></a>
@@ -102,4 +133,12 @@ const developer = {
   <a href="https://wa.me/628974152000"><img src="https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a>
   <a href="https://t.me/inihansal"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
   <a href="mailto:hansalrldigitalcloud.id@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-</div>
+  <a href="https://github.com/Hansalrl2"><img src="https://img.shields.io/badge/Follow_%40Hansalrl2-0d1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+</p>
+
+<p align="center"><i>⚡ Crafted with code & caffeine by Hans — CV Hansalrl Digital Cloud</i></p>
+
+<!-- ================= FOOTER ================= -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:00F5D4,100:7B2FF7&height=120&section=footer" alt="footer" />
+</p>
