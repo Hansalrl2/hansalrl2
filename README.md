@@ -1,356 +1,55 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:1f2a48,100:0d1117&height=175&section=header&text=hansalrl2&fontSize=64&fontColor=7ee787&animation=fadeIn&fontAlignY=40&desc=Code.%20Automate.%20Share%20for%20Free.&descSize=15&descAlignY=68&descColor=c9d1d9" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0055,20:FFD166,40:39FF14,60:00D9FF,80:7B2FF7,100:FF00FF&height=210&section=header&text=HANSALRL2&fontSize=70&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=FULL%20RGB%20DEV%20LAB%20%E2%80%A2%20FREE%20BOTS%20%E2%80%A2%20OPEN%20SOURCE&descSize=16&descAlignY=62&descColor=0d1117" alt="rgb header" />
 </div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="38" alt="wave" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=79C0FF&center=true&vCenter=true&width=640&lines=Welcome+to+Hans's+Digital+Workspace;Crafting+FREE+WhatsApp+%26+Telegram+Bots;Open-Source+Tools+%E2%80%A2+Web+Apps+%E2%80%A2+APIs;CV+Hansalrl+Digital+Cloud+(Since+2016)" alt="typing" />
+​<div align="center">
+<img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="44" alt="welcome wave" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=800&color=00F5D4&center=true&vCenter=true&width=640&lines=Welcome+to+Hans's+Full+RGB+Dev+Lab!;Building+FREE+WhatsApp+%26+Telegram+Bots;Open-Source+Tools+%E2%80%A2+Web+Apps+%E2%80%A2+APIs;CV+Hansalrl+Digital+Cloud+(Since+2016);Star+%26+Follow+for+New+Free+Bot+Drops!" alt="welcome typing" />
+<img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="44" alt="welcome wave" />
 </div>
-
-<p align="center">
-  <i>Tempat berbagi script bot WhatsApp, otomatisasi, web utility, dan tools open-source yang bersih, ringan, dan gratis untuk komunitas.</i>
+​<p align="center">
+<b>Selamat datang di markas coding & open-source Hans (@Hansalrl2)!</b><br/>
+<i>100% single-column ringan untuk semua HP — full animasi, full RGB, full codingan, tanpa tabel ribet.</i>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hansalrl2&style=flat-square&color=58a6ff&label=VIEWS" alt="views" />
-  <img src="https://img.shields.io/github/followers/Hansalrl2?style=flat-square&logo=github&color=21262d&label=FOLLOWERS" alt="followers" />
-  <img src="https://img.shields.io/github/stars/Hansalrl2?style=flat-square&logo=github&color=388bfd&label=STARS" alt="stars" />
-  <img src="https://img.shields.io/badge/SINCE-2016-238636?style=flat-square" alt="since 2016" />
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-FREE_BOTS-7ee787?style=flat-square&labelColor=0d1117" alt="free bots" />
+​<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Hansalrl2&style=for-the-badge&color=FF0055&label=PROFILE+VIEWS" alt="views" />
+<img src="https://img.shields.io/github/followers/Hansalrl2?style=for-the-badge&logo=github&logoColor=0d1117&color=FFD166&label=FOLLOWERS" alt="followers" />
+<img src="https://img.shields.io/github/stars/Hansalrl2?style=for-the-badge&logo=github&logoColor=0d1117&color=39FF14&label=TOTAL+STARS" alt="stars" />
+<img src="https://img.shields.io/badge/SINCE-2016-00D9FF?style=for-the-badge&logo=clockify&logoColor=0d1117" alt="since 2016" />
+<img src="https://img.shields.io/badge/MODE-FULL+RGB-FF00FF?style=for-the-badge&logo=sparkles&logoColor=FFFFFF" alt="full rgb" />
 </p>
-
-<p align="center">
-  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/hansalrl.zone.id-0d1117?style=for-the-badge&logo=googlechrome&logoColor=79C0FF" alt="Portal" /></a>
-  <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/ahccopytext.biz.id-0d1117?style=for-the-badge&logo=fastify&logoColor=D2A8FF" alt="AHC Copytext" /></a>
-  <a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/SociaBuzz-0d1117?style=for-the-badge&logo=buymeacoffee&logoColor=FFD166" alt="SociaBuzz" /></a>
-  <a href="https://t.me/inihansal"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
-  <a href="https://whatsapp.com/channel/0029VaGpjVw002TG5u8KXd1k"><img src="https://img.shields.io/badge/WA_Channel-0d1117?style=for-the-badge&logo=whatsapp&logoColor=7ee787" alt="WA Channel" /></a>
+​<p align="center">
+<a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/PORTAL-hansalrl.zone.id-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="PORTAL" /></a>
+<a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/WEB-ahccopytext.biz.id-7B2FF7?style=for-the-badge&logo=fastify&logoColor=FFFFFF" alt="WEB" /></a>
+<a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/SHOP-SociaBuzz-FFD166?style=for-the-badge&logo=buymeacoffee&logoColor=0d1117" alt="SHOP" /></a>
+<a href="https://t.me/inihansal"><img src="https://img.shields.io/badge/TELEGRAM-@inihansal-00D9FF?style=for-the-badge&logo=telegram&logoColor=0d1117" alt="TELEGRAM" /></a>
+<a href="https://whatsapp.com/channel/0029VaGpjVw002TG5u8KXd1k"><img src="https://img.shields.io/badge/WA%20CHANNEL-JOIN%20NOW-39FF14?style=for-the-badge&logo=whatsapp&logoColor=0d1117" alt="WA CHANNEL" /></a>
+<a href="https://www.youtube.com/@xihanzalidclip"><img src="https://img.shields.io/badge/YOUTUBE-@xihanzalidclip-FF0055?style=for-the-badge&logo=youtube&logoColor=FFFFFF" alt="YOUTUBE" /></a>
+<a href="https://www.tiktok.com/@xihanzalidclip"><img src="https://img.shields.io/badge/TIKTOK-@xihanzalidclip-FF00FF?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TIKTOK" /></a>
+<a href="https://www.instagram.com/yoyocnkg"><img src="https://img.shields.io/badge/INSTAGRAM-@yoyocnkg-FF007F?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="INSTAGRAM" /></a>
+<a href="https://www.snackvideo.com/@xihanzalid"><img src="https://img.shields.io/badge/SNACKVIDEO-@xihanzalid-FF5500?style=for-the-badge&logo=video&logoColor=FFFFFF" alt="SNACKVIDEO" /></a>
+<a href="mailto:hansalrldigitalcloud.id@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-3A86FF?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="EMAIL" /></a>
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">⚡ Whoami</h2>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="coding cat" />
+​<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="rgb divider" />
+​<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=900&color=FF00FF&center=true&vCenter=true&width=560&lines=QUICK+RGB+NAVIGATION" alt="QUICK RGB NAVIGATION" />
 </p>
-
-```ts
-// profile.config.ts
-export const developer = {
-  handle: "@Hansalrl2",
-  alias: "Hans",
-  studio: "CV Hansalrl Digital Cloud (Since 2016)",
-  creative: "XIHANZALIDCLIP • Creator Studio",
-  region: "Central Java, Indonesia (UTC+7)",
-  mission: "Build clean automation & release free bots for everyone",
-  nextDrops: ["Free WA Bot (Baileys)", "WA Store Free", "Telegram Utils"],
-  sites: ["[https://hansalrl.zone.id](https://hansalrl.zone.id)", "[https://ahccopytext.biz.id](https://ahccopytext.biz.id)"],
-  shop: "[https://sociabuzz.com/xihanzalidclip](https://sociabuzz.com/xihanzalidclip)"
-} as const;
-```
-
-- 🤖 **Fokus Utama:** Bot WhatsApp & Telegram gratis, ringan, dan siap jalan 24/7
-- 🚀 **Flagship:** [ClipForge Studio](https://github.com/Hansalrl2/clipforge-studio) (AGPLv3 cross-terminal creator suite)
-- 🌐 **Website:** [hansalrl.zone.id](https://hansalrl.zone.id/) & [ahccopytext.biz.id](https://ahccopytext.biz.id/)
-- 🎬 **Creative Shop:** [SociaBuzz — XIHANZALIDCLIP](https://sociabuzz.com/xihanzalidclip)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">💻 Live Code Lab</h2>
-
-<details open>
-<summary><b>1. WhatsApp Bot Core (Node.js / Baileys)</b></summary>
-
-```js
-import makeWASocket, { useMultiFileAuthState, DisconnectReason } from "@whiskeysockets/baileys";
-
-async function startHansBot() {
-  const { state, saveCreds } = await useMultiFileAuthState("./session");
-  const sock = makeWASocket({ auth: state, printQRInTerminal: true });
-
-  sock.ev.on("creds.update", saveCreds);
-  sock.ev.on("connection.update", ({ connection, lastDisconnect }) => {
-    const shouldReconnect = lastDisconnect?.error?.output?.statusCode !== DisconnectReason.loggedOut;
-    if (connection === "close" && shouldReconnect) startHansBot();
-    if (connection === "open") console.log("[HANS-BOT] Online & ready.");
-  });
-
-  sock.ev.on("messages.upsert", async ({ messages }) => {
-    const msg = messages[0];
-    if (!msg?.message || msg.key.fromMe) return;
-    const text = msg.message.conversation || msg.message.extendedTextMessage?.text || "";
-    if (text.trim() === ".ping") {
-      await sock.sendMessage(msg.key.remoteJid, { text: "Pong! Bot aktif & responsif." }, { quoted: msg });
-    }
-  });
-}
-
-startHansBot();
-```
-
-</details>
-
-<details>
-<summary><b>2. Dynamic QRIS Payment Helper (TypeScript)</b></summary>
-
-```ts
-interface OrderPayload {
-  orderId: string;
-  baseAmount: number;
-}
-
-export function generateUniqueAmount({ orderId, baseAmount }: OrderPayload) {
-  const uniqueCode = (parseInt(orderId.slice(-3), 16) % 499) + 1;
-  return {
-    orderId,
-    baseAmount,
-    uniqueCode,
-    totalPayable: baseAmount + uniqueCode,
-    expiresInMinutes: 15,
-  };
-}
-```
-
-</details>
-
-<details>
-<summary><b>3. Cross-Terminal Quick Bootstrap (Bash)</b></summary>
-
-```bash
-#!/usr/bin/env bash
-set -euo pipefail
-
-echo ">> Cloning Hansalrl2 Open-Source Tooling..."
-git clone [https://github.com/Hansalrl2/clipforge-studio.git](https://github.com/Hansalrl2/clipforge-studio.git)
-cd clipforge-studio
-npm install --production
-echo ">> Ready on Termux, Linux, macOS & Windows Terminal!"
-```
-
-</details>
-
-<details>
-<summary><b>4. H2H Prepaid Automation Runner (Python)</b></summary>
-
-```python
-from dataclasses import dataclass
-
-@dataclass
-class ProductSync:
-    sku: str
-    name: str
-    price: int
-    active: bool = True
-
-def normalize_catalog(items: list[dict]) -> list[ProductSync]:
-    return [
-        ProductSync(sku=i["code"].upper(), name=i["title"].strip(), price=int(i["price"]))
-        for i in items
-        if i.get("available", False)
-    ]
-```
-
-</details>
-
-<details>
-<summary><b>5. Integrity Guard (Rust)</b></summary>
-
-```rust
-use std::fs;
-
-pub fn verify_manifest(expected_files: &[&str]) -> bool {
-    expected_files.iter().all(|path| fs::metadata(path).is_ok())
-}
-
-fn main() {
-    let files = ["index.js", "package.json", "config.json"];
-    if verify_manifest(&files) {
-        println!("[OK] Integrity check passed.");
-    } else {
-        eprintln!("[ERR] Missing core file(s).");
-    }
-}
-```
-
-</details>
-
-<details>
-<summary><b>6. Order Ledger Schema (SQL)</b></summary>
-
-```sql
-CREATE TABLE IF NOT EXISTS bot_orders (
-  order_id     VARCHAR(32) PRIMARY KEY,
-  customer_id  VARCHAR(64) NOT NULL,
-  product_sku  VARCHAR(40) NOT NULL,
-  amount_idr   INTEGER NOT NULL,
-  status       VARCHAR(16) DEFAULT 'PENDING',
-  created_at   TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE INDEX idx_orders_status ON bot_orders(status);
-```
-
-</details>
-
-<details>
-<summary><b>7. Upcoming Free Bot Manifest (JSON)</b></summary>
-
-```json
-{
-  "publisher": "Hansalrl2",
-  "organization": "CV Hansalrl Digital Cloud",
-  "since": 2016,
-  "upcoming_free_repos": [
-    { "name": "wa-bot-free", "stack": ["Node.js", "Baileys"], "license": "Free", "status": "in-development" },
-    { "name": "wa-store-lite", "stack": ["Node.js", "JSON/SQLite"], "license": "Free", "status": "planned" },
-    { "name": "tg-utils-bot", "stack": ["Node.js", "Telegraf"], "license": "Free", "status": "lab" }
-  ]
-}
-```
-
-</details>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">📊 Skill Progress Bars</h2>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/V4NSR1NG2p0KeJJyr5/giphy.gif" width="280" alt="coder binary gif" />
+​<p align="center">
+<a href="#whoami"><img src="https://img.shields.io/badge/01-WHOAMI-FF0055?style=for-the-badge" alt="01" /></a>
+<a href="#roadmap"><img src="https://img.shields.io/badge/02-FREE%20BOTS-FF5500?style=for-the-badge" alt="02" /></a>
+<a href="#skills"><img src="https://img.shields.io/badge/03-RGB%20SKILLS-FFD166?style=for-the-badge" alt="03" /></a>
+<a href="#portfolio"><img src="https://img.shields.io/badge/04-PORTFOLIO-39FF14?style=for-the-badge" alt="04" /></a>
+<a href="#codelab"><img src="https://img.shields.io/badge/05-CODE%20LAB-00F5D4?style=for-the-badge" alt="05" /></a>
+<a href="#minigames"><img src="https://img.shields.io/badge/06-MINI%20GAMES-00D9FF?style=for-the-badge" alt="06" /></a>
+<a href="#stats"><img src="https://img.shields.io/badge/07-LIVE%20STATS-3A86FF?style=for-the-badge" alt="07" /></a>
+<a href="#faq"><img src="https://img.shields.io/badge/08-FAQ-7B2FF7?style=for-the-badge" alt="08" /></a>
+<a href="#socials"><img src="https://img.shields.io/badge/09-ALL%20SOCIALS-FF00FF?style=for-the-badge" alt="09" /></a>
 </p>
-
+​<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="rgb divider" />
+​<a name="whoami"></a>
 <p align="center">
-  <img src="https://progress-bar.xyz/92/?title=JS+%2F+NODE&width=260&progress_color=7ee787&style=for-the-badge" alt="JS Node 92%" /><br/>
-  <img src="https://progress-bar.xyz/95/?title=BOT+%2F+API&width=260&progress_color=79c0ff&style=for-the-badge" alt="Bot API 95%" /><br/>
-  <img src="https://progress-bar.xyz/82/?title=PYTHON&width=260&progress_color=d2a8ff&style=for-the-badge" alt="Python 82%" /><br/>
-  <img src="https://progress-bar.xyz/86/?title=WEB+DEV&width=260&progress_color=7ee787&style=for-the-badge" alt="Web Dev 86%" /><br/>
-  <img src="https://progress-bar.xyz/85/?title=DEVOPS&width=260&progress_color=79c0ff&style=for-the-badge" alt="DevOps 85%" /><br/>
-  <img src="https://progress-bar.xyz/58/?title=RUST+%2F+AI&width=260&progress_color=ffd166&style=for-the-badge" alt="Rust AI 58%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=600&lines=WHOAMI+//+HANS+@HANSALRL2" alt="WHOAMI // HANS @HANSALRL2" />
 </p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,py,rust,bash&theme=dark" alt="icons 1" /><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,mysql,mongodb,sqlite,linux,docker,git&theme=dark" alt="icons 2" />
+​<p align="center">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="coding cat" />
+<img src="https://media.giphy.com/media/XreQmk7ETCak0/giphy.gif" width="180" alt="thumbs up" />
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">🚀 Portfolio & Upcoming Free Drops</h2>
-
-<div align="center">
-  <a href="https://github.com/Hansalrl2/clipforge-studio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=clipforge-studio&theme=tokyonight&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787&border_color=30363d" alt="clipforge-studio" />
-  </a><br/>
-  <a href="https://github.com/Hansalrl2/veestorebot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=veestorebot&theme=tokyonight&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787&border_color=30363d" alt="veestorebot" />
-  </a><br/>
-  <a href="https://github.com/Hansalrl2/chat-server">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=chat-server&theme=tokyonight&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787&border_color=30363d" alt="chat-server" />
-  </a><br/>
-  <a href="https://github.com/Hansalrl2/prabayarh2h-serpul-test">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=prabayarh2h-serpul-test&theme=tokyonight&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787&border_color=30363d" alt="prabayarh2h-serpul-test" />
-  </a>
-</div>
-
-### 🌐 Live Platforms & Roadmap
-
-- 🚧 **Free WhatsApp Bot Series** — Open-source `Node.js` + `Baileys` bot *(Coming Soon — FREE)*
-- 🚧 **WA Store Lite** — Template bot toko WA ringan & rapi *(Planned — FREE)*
-- 🧪 **Telegram Utility & SMM Tools** — Automasi `Telegraf` & API monitor *(In Lab — FREE)*
-- 🌍 **[Hansalrl Zone](https://hansalrl.zone.id/)** — Portal utama portofolio & ekosistem digital
-- ✍️ **[AHC COPYTEXT](https://ahccopytext.biz.id/)** — Web app copywriting & text utility
-- 🎬 **[XIHANZALIDCLIP Studio](https://sociabuzz.com/xihanzalidclip)** — Jasa Animasi 2D/2.5D & UI Edit Lirik 60 FPS
-- 🤖 **[Telegram SMM & QRIS Bot](https://t.me/inihansal)** — Auto-order cloud fulfillment
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">🎮 Mini-Game Arcade</h2>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/XreQmk7ETCak0/giphy.gif" width="160" alt="thumbs up" />
-  <img src="https://media.giphy.com/media/xUySTVNHpdACknfKuc/giphy.gif" width="190" alt="gaming coding" />
-</p>
-
-<details>
-<summary><b>🕹️ Terminal Breach — 3-Level Puzzle (Klik untuk Main)</b></summary>
-<br/>
-
-**Level 1:** Port lokal default `Node.js / Express`?
-<details><summary><code>A) 21</code></summary>❌ Port FTP. Coba lagi!</details>
-<details><summary><code>B) 3000</code></summary>
-✅ <b>OPEN!</b> Lanjut ke <b>Level 2</b>:<br/>
-<b>Level 2:</b> Pengunci integritas anti-recode?
-<details><summary><code>A) SHA-256 Lock</code></summary>
-✅ <b>VERIFIED!</b> Lanjut ke <b>Level 3</b>:<br/>
-<b>Level 3:</b> Command push ke branch <code>main</code>?
-<details><summary><code>A) git push origin main</code></summary>🏆 <b>ROOT ACCESS!</b> Jangan lupa ⭐ <a href="https://github.com/Hansalrl2/clipforge-studio">ClipForge Studio</a>!</details>
-<details><summary><code>B) git reset --hard</code></summary>💥 Waduh kehapus! Coba lagi!</details>
-</details>
-<details><summary><code>B) todo.txt</code></summary>❌ Salah!</details>
-</details>
-</details>
-
-<details>
-<summary><b>⚔️ Tic-Tac-Toe — Tantang @Hansalrl2 (Klik Kotak!)</b></summary>
-<br/>
-<p align="center">
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R1C1&body=Move:%20R1C1%20(X)">⬜</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R1C2&body=Move:%20R1C2%20(X)">⬜</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R1C3&body=Move:%20R1C3%20(X)">⬜</a><br/>
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R2C1&body=Move:%20R2C1%20(X)">⬜</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues">❌</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R2C3&body=Move:%20R2C3%20(X)">⬜</a><br/>
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R3C1&body=Move:%20R3C1%20(X)">⬜</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R3C2&body=Move:%20R3C2%20(X)">⬜</a> &nbsp;
-  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=TicTacToe:%20R3C3&body=Move:%20R3C3%20(X)">⬜</a>
-</p>
-</details>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">📈 Live Stats & Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hansalrl2&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=3" alt="trophies" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-stats.vercel.app/api?username=Hansalrl2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787" alt="stats" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hansalrl2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=79c0ff" alt="langs" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=Hansalrl2&theme=tokyonight&hide_border=true&ring=79c0ff&fire=7ee787&currStreakLabel=79c0ff" alt="streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hansalrl2&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=79c0ff&point=7ee787&hide_border=true&area=true" alt="activity" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<h2 align="center">🌐 Connect & Support</h2>
-
-<p align="center">
-  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/Hansalrl_Zone-0d1117?style=for-the-badge&logo=googlechrome&logoColor=79c0ff" alt="Hansalrl Zone" /></a>
-  <a href="https://ahccopytext.biz.id/"><img src="https://img.shields.io/badge/AHC_Copytext-0d1117?style=for-the-badge&logo=fastify&logoColor=d2a8ff" alt="AHC Copytext" /></a>
-  <a href="https://sociabuzz.com/xihanzalidclip"><img src="https://img.shields.io/badge/SociaBuzz-0d1117?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166" alt="SociaBuzz" /></a>
-  <a href="https://www.youtube.com/@xihanzalidclip"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=ff5555" alt="YouTube" /></a>
-  <a href="https://www.tiktok.com/@xihanzalidclip"><img src="https://img.shields.io/badge/TikTok-0d1117?style=for-the-badge&logo=tiktok&logoColor=ffffff" alt="TikTok" /></a>
-  <a href="https://www.instagram.com/yoyocnkg"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff79c6" alt="Instagram" /></a>
-  <a href="https://www.snackvideo.com/@xihanzalid"><img src="https://img.shields.io/badge/SnackVideo-0d1117?style=for-the-badge&logo=video&logoColor=ffb86c" alt="SnackVideo" /></a>
-  <a href="https://whatsapp.com/channel/0029VaGpjVw002TG5u8KXd1k"><img src="https://img.shields.io/badge/WA_Channel-0d1117?style=for-the-badge&logo=whatsapp&logoColor=7ee787" alt="WA Channel" /></a>
-  <a href="https://t.me/inihansal"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=26a5e4" alt="Telegram" /></a>
-  <a href="mailto:hansalrldigitalcloud.id@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" /></a>
-</p>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:1f2a48,100:0d1117&height=90&section=footer&text=Follow+%40Hansalrl2+%E2%80%A2+Star+for+Upcoming+Free+Bots&fontSize=14&fontColor=79c0ff" alt="footer" />
-</div>
