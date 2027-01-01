@@ -1186,6 +1186,78 @@ Benar! Lanjut ke **Level 3**: Command push ke branch `main`?
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
+<a name="interactive-hub"></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=600&lines=INTERACTIVE+HUB+%26+AI+CHAT" alt="INTERACTIVE HUB & AI CHAT" />
+</p>
+
+<p align="center">
+  <i>GitHub memblokir JavaScript & paket npm langsung di dalam README, jadi interaksi di bawah ini dirancang 100% native — tinggal klik langsung jalan tanpa install apa pun!</i>
+</p>
+
+### 🤖 1-Click AI Assistant (Langsung Aktif)
+
+Pilih topik di bawah untuk langsung ngobrol dengan AI gratis (prompt sudah terisi otomatis):
+
+<p align="center">
+  <a href="https://gemini.google.com/app?q=Jelaskan+proyek+open-source+ClipForge+Studio+dan+ekosistem+bot+Node.js+Baileys+untuk+pemula"><img src="https://img.shields.io/badge/AI%20CHAT-TANYA%20SOAL%20BOT%20WA-00F5D4?style=for-the-badge&logo=googlegemini&logoColor=0d1117" alt="AI CHAT" /></a>
+  <a href="https://chatgpt.com/?q=Buatkan+ide+fitur+bot+WhatsApp+Node.js+Baileys+yang+ringan+untuk+Termux"><img src="https://img.shields.io/badge/AI%20CHAT-IDE%20FITUR%20BOT-39FF14?style=for-the-badge&logo=openai&logoColor=0d1117" alt="AI CHAT" /></a>
+  <a href="https://www.perplexity.ai/search?q=Best+practices+Node.js+WhatsApp+bot+Baileys+PM2+anti+memory+leak"><img src="https://img.shields.io/badge/AI%20SEARCH-TIPS%20NODE.JS%20+%20PM2-00D9FF?style=for-the-badge&logo=perplexity&logoColor=0d1117" alt="AI SEARCH" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=Ask+Hans:+&body=Halo+Hans,+aku+mau+tanya+soal..."><img src="https://img.shields.io/badge/ASK%20HANS-TANYA%20LANGSUNG-7B2FF7?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="ASK HANS" /></a>
+</p>
+
+### 🗳️ Live Voting: Repo Bot Gratis Berikutnya
+
+Klik salah satu tombol di bawah untuk ikut memilih proyek gratis mana yang paling kamu tunggu:
+
+<p align="center">
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=VOTE:+Free+WhatsApp+Bot+(Baileys)&body=Aku+vote+Free+WhatsApp+Bot+rilis+duluan!"><img src="https://img.shields.io/badge/VOTE%201-FREE%20WA%20BOT-39FF14?style=for-the-badge" alt="VOTE 1" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=VOTE:+WA+Store+Lite+Free&body=Aku+vote+WA+Store+Lite+rilis+duluan!"><img src="https://img.shields.io/badge/VOTE%202-WA%20STORE%20LITE-FFD166?style=for-the-badge" alt="VOTE 2" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=VOTE:+Telegram+Utility+Pack&body=Aku+vote+Telegram+Utility+Pack+rilis+duluan!"><img src="https://img.shields.io/badge/VOTE%203-TELEGRAM%20UTILS-00D9FF?style=for-the-badge" alt="VOTE 3" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=VOTE:+ClipForge+Studio+Update&body=Aku+vote+update+fitur+baru+ClipForge+Studio!"><img src="https://img.shields.io/badge/VOTE%204-CLIPFORGE%20UPDATE-FF00FF?style=for-the-badge" alt="VOTE 4" /></a>
+</p>
+
+### ✍️ Interactive Guestbook & Reaksi Pengunjung
+
+Tinggalkan jejak, request fitur, atau kasih reaksi cepat:
+
+<p align="center">
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=Guestbook:+Halo+Hans!&body=Halo+Hans!+Aku+mampir+ke+profil+GitHub+kamu.+Pesan:"><img src="https://img.shields.io/badge/GUESTBOOK-TULIS%20PESAN-FF0055?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GUESTBOOK" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=Feature+Request:+&body=Ide+fitur+atau+bot+yang+aku+usulkan:"><img src="https://img.shields.io/badge/REQUEST-USUL%20FITUR-FF5500?style=for-the-badge" alt="REQUEST" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=Reaction:+Keren+Banget!&body=Profil+dan+proyeknya+keren!"><img src="https://img.shields.io/badge/REACTION-KEREN-00F5D4?style=for-the-badge" alt="REACTION" /></a>
+  <a href="https://github.com/Hansalrl2/hansalrl2/issues/new?title=Collab+Invite:+&body=Halo+Hans,+ayo+kolaborasi+di+proyek:"><img src="https://img.shields.io/badge/COLLAB-AJAK%20KOLAB-3A86FF?style=for-the-badge" alt="COLLAB" /></a>
+</p>
+
+<details>
+<summary><b>✂️ Mini-Game 4: Batu-Gunting-Kertas vs Bot</b> <img src="https://img.shields.io/badge/GAME%2004-RPS-FF5500?style=for-the-badge" alt="GAME 04" /></summary>
+
+Pilih jurusmu sekarang (tanpa curang!):
+
+<details><summary>🪨 <b>Pilih BATU</b></summary>Bot memilih ✂️ <b>GUNTING</b> — 🎉 <b>KAMU MENANG!</b></details>
+<details><summary>📄 <b>Pilih KERTAS</b></summary>Bot memilih 🪨 <b>BATU</b> — 🎉 <b>KAMU MENANG!</b></details>
+<details><summary>✂️ <b>Pilih GUNTING</b></summary>Bot memilih 📄 <b>KERTAS</b> — 🎉 <b>KAMU MENANG!</b></details>
+
+</details>
+
+<details>
+<summary><b>⚡ Mini-Game 5: Tebak Output JavaScript</b> <img src="https://img.shields.io/badge/GAME%2005-JS%20QUIZ-FF007F?style=for-the-badge" alt="GAME 05" /></summary>
+
+**Soal 1:** Apa hasil dari `[] + []` di JavaScript?
+<details><summary><code>"" (string kosong)</code></summary>✅ <b>Benar!</b> Keduanya dikonversi ke string lalu digabung.</details>
+<details><summary><code>[] (array kosong)</code></summary>❌ Salah! Operator `+` memicu konversi string.</details>
+
+**Soal 2:** Apa hasil dari `0.1 + 0.2 === 0.3`?
+<details><summary><code>false</code></summary>✅ <b>Benar!</b> Karena presisi floating-point IEEE 754 menghasilkan <code>0.30000000000000004</code>.</details>
+<details><summary><code>true</code></summary>❌ Jebakan klasik floating-point JS!</details>
+
+**Soal 3:** Apa hasil dari `typeof NaN`?
+<details><summary><code>"number"</code></summary>✅ <b>Tepat!</b> Meskipun kepanjangannya Not-a-Number, tipenya tetap <code>number</code>.</details>
+<details><summary><code>"undefined"</code></summary>❌ Salah!</details>
+
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
 <a name="telemetry"></a>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=560&lines=LIVE+STATS+%26+TROPHIES" alt="LIVE STATS & TROPHIES" />
