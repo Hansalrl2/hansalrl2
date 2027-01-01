@@ -9,7 +9,12 @@
 </div>
 
 <p align="center">
-  <i>Membangun bot WhatsApp, Telegram, otomatisasi, web utility, dan tools open-source yang ringan, bersih, serta gratis untuk komunitas.</i>
+  <b>Selamat datang di ruang kerja terbuka Hans (@Hansalrl2).</b><br/>
+  <i>Di sini setiap baris kode ditulis dengan satu tujuan sederhana: menyelesaikan masalah nyata secara cepat, ringan, aman, dan bisa dipakai siapa saja — mulai dari pengguna HP di Termux sampai server Linux produksi.</i>
+</p>
+
+<p align="center">
+  Kalau kamu sering kesal nemu script bot yang berat, penuh error, dokumentasinya membingungkan, atau serba berbayar padahal fiturnya sederhana — kamu mendarat di profil yang tepat. Mulai dari tools lintas terminal hingga koleksi <b>Bot WhatsApp & Telegram gratis</b> yang sedang disiapkan, semuanya diracik supaya langsung jalan tanpa drama.
 </p>
 
 <p align="center">
@@ -71,9 +76,18 @@ export const developer = {
 } as const;
 ```
 
-- **Prinsip kode:** ringan, hemat RAM, mudah dibaca, minim dependensi, dan siap jalan di Termux maupun server Linux.
-- **Layanan kreatif:** 2D/2.5D Explainer Animation, UI Edit Lirik 60 FPS, dan produksi short-form orisinal lewat [SociaBuzz](https://sociabuzz.com/xihanzalidclip).
-- **Kolaborasi & kontak bisnis:** [Telegram @inihansal](https://t.me/inihansal) atau email `hansalrldigitalcloud.id@gmail.com`.
+### Cerita Singkat di Balik Layar
+
+Perjalanan ngoding ini dimulai dari rasa penasaran sederhana: bagaimana cara membuat komputer dan server bekerja otomatis saat kita sedang istirahat. Sejak **2016** lewat bendera **CV Hansalrl Digital Cloud**, fokus utamaku selalu berkutat di ekosistem otomatisasi — membangun bot WhatsApp, bot Telegram, integrasi pembayaran dinamis, sampai aplikasi web utilitas yang benar-benar dipakai orang setiap hari.
+
+Aku percaya software yang bagus tidak harus ribet atau boros resource. Justru tantangan paling seru sebagai developer adalah bikin sistem yang tetap ngebut di perangkat terbatas, tahan banting saat traffic naik, dan mudah dipelajari ulang oleh developer lain yang membaca kodenya.
+
+Di luar dunia backend dan bot, aku juga aktif memproduksi karya visual melalui **XIHANZALIDCLIP • Creator Studio** — mulai dari video animasi 2D/2.5D explainer, UI edit lirik 60 FPS, hingga konten short-form orisinal.
+
+- **Filosofi ngoding:** tulis kode sebersih mungkin, hindari bloatware, utamakan keamanan, dan dokumentasikan dengan jelas.
+- **Fokus komunitas:** merilis lebih banyak repositori **Bot WA & Telegram gratis** agar pemula maupun developer bisa langsung belajar dan deploy.
+- **Layanan kreatif resmi:** tersedia lengkap di [SociaBuzz (@xihanzalidclip)](https://sociabuzz.com/xihanzalidclip).
+- **Kontak & kolaborasi:** hubungi via [Telegram @inihansal](https://t.me/inihansal) atau email `hansalrldigitalcloud.id@gmail.com`.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -82,7 +96,9 @@ export const developer = {
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=FFD166&center=true&vCenter=true&width=620&lines=UPCOMING+FREE+REPOSITORIES" alt="UPCOMING FREE REPOSITORIES" />
 </p>
 
-- **Free WhatsApp Bot Series (`wa-bot-free`)** — Multi-device bot berbasis `Node.js` + `Baileys`, plugin command modular, auto-reconnect, anti-spam dasar, dan siap deploy di Termux/PM2/Panel. *(Status: In Development — FREE)*
+Ke depannya, profil ini tidak hanya jadi etalase portofolio, tapi juga pusat rilis **repositori gratis siap pakai** untuk komunitas developer Indonesia dan global. Setiap proyek dirancang modular supaya kamu bebas memodifikasi fitur sesuai kebutuhan tanpa harus bongkar ulang dari nol.
+
+- **Free WhatsApp Bot Series (`wa-bot-free`)** — Multi-device bot berbasis `Node.js` + `Baileys` dengan struktur plugin command yang rapi, auto-reconnect stabil, anti-spam sliding window, konsumsi RAM irit, dan panduan pasang lengkap untuk Termux, Linux VPS, PM2, maupun Panel. *(Status: In Development — 100% FREE)*
 - **WA Store Lite (`wa-store-lite`)** — Template bot toko WA ringan dengan katalog JSON/SQLite, kalkulasi kode unik transaksi, dan rekap pesanan harian. *(Status: Planned — FREE)*
 - **Telegram Utility Pack (`tg-utils-bot`)** — Bot `Telegraf` untuk monitoring endpoint, status API, log webhook, dan automasi rutin. *(Status: In Lab — FREE)*
 - **ClipForge Studio Upgrades** — Perbaikan berkelanjutan untuk 4K downloader, offline AI clipper suite, dan kompatibilitas lintas terminal. *(Status: Active — FREE)*
@@ -1201,6 +1217,28 @@ Benar! Lanjut ke **Level 3**: Command push ke branch `main`?
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
+<a name="dev-notes"></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=600&lines=DEVELOPER+NOTES+%26+PRINCIPLES" alt="DEVELOPER NOTES & PRINCIPLES" />
+</p>
+
+### 1. Kenapa Bot yang Ringan Selalu Menang di Production
+Banyak proyek bot tumbang bukan karena kurang fitur, melainkan karena terlalu banyak dependensi berat yang tidak perlu. Dengan menjaga arsitektur tetap tipis, memakai operasi I/O non-blocking, dan membatasi concurrency antrean pesan, bot bisa tetap responsif 24 jam penuh bahkan di server kecil atau Termux.
+
+### 2. Keamanan Bukan Fitur Tambahan
+Dari awal baris pertama ditulis, pemisahan kredensial (`.env`), validasi input pengguna, verifikasi tanda tangan webhook (`HMAC-SHA256`), dan pengecekan integritas file (`SHA-256`) selalu jadi standar wajib. Kebiasaan kecil ini menyelamatkan banyak jam debugging dan mencegah kebocoran data di kemudian hari.
+
+### 3. Membangun untuk Semua Terminal
+Tidak semua orang belajar ngoding dengan perangkat mahal. Karena itu, proyek seperti **ClipForge Studio** dan seri bot gratis mendatang selalu diuji agar nyaman dijalankan di berbagai terminal: Termux Android, Windows Terminal, Git Bash, macOS iTerm2, Linux Bash, hingga iOS iSH/a-Shell.
+
+### 4. Otomatisasi Pembayaran & Anti-Salah Nominal
+Dalam sistem toko otomatis, kesalahan baca nominal sekecil apa pun bisa menghambat transaksi. Penggunaan kode unik dinamis, batas kedaluwarsa invoice, dan pencatatan ledger atomik memastikan setiap pesanan terlacak jelas dari status `PENDING` sampai `PAID`.
+
+### 5. Berbagi Kode Tanpa Kehilangan Identitas Karya
+Open-source adalah cara terbaik untuk tumbuh bareng komunitas. Kamu bebas belajar, fork, dan mengembangkan proyek publik di profil ini — cukup hormati lisensi yang berlaku dan jangan hapus kredit asli repositori agar ekosistem berbagi tetap sehat.
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
 <a name="faq"></a>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=900&color=FF007F&center=true&vCenter=true&width=480&lines=TIMELINE+%26+FAQ" alt="TIMELINE & FAQ" />
@@ -1223,8 +1261,23 @@ Semua paket orisinal tersedia langsung di <a href="https://sociabuzz.com/xihanza
 
 <details>
 <summary><b>Bagaimana cara kolaborasi atau lapor bug?</b></summary>
-Buka Issue di repositori terkait atau hubungi lewat <a href="https://t.me/inihansal">Telegram (@inihansal)</a> / email <code>hansalrldigitalcloud.id@gmail.com</code>.
+Buka Issue di repositori terkait lengkap dengan langkah reproduksi error-nya, atau hubungi langsung lewat <a href="https://t.me/inihansal">Telegram (@inihansal)</a> / email <code>hansalrldigitalcloud.id@gmail.com</code>.
 </details>
+
+<details>
+<summary><b>Apakah script bot gratis nanti cocok untuk pemula?</b></summary>
+Sangat cocok. Struktur folder dibuat sejelas mungkin, konfigurasi dipusatkan di satu tempat, dan dilengkapi panduan langkah demi langkah dari instalasi sampai bot online.
+</details>
+
+<details>
+<summary><b>Bagaimana cara mendukung pengembangan proyek open-source di sini?</b></summary>
+Cukup klik <b>Follow @Hansalrl2</b>, kasih <b>⭐ Star</b> di repositori favoritmu, bagikan ke teman sesama developer, atau dukung langsung lewat <a href="https://sociabuzz.com/xihanzalidclip">SociaBuzz (@xihanzalidclip)</a>.
+</details>
+
+<p align="center">
+  <b>Terima kasih sudah mampir dan membaca sampai sini!</b><br/>
+  <i>Terus belajar, terus eksperimen, dan jangan takut merilis karya pertamamu. Sampai jumpa di commit dan rilis gratis berikutnya!</i>
+</p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
