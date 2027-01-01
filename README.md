@@ -1,131 +1,88 @@
-<!-- Header -->
-<h1 align="center">Hi there, I'm Yohanes 👋</h1>
+# Hi there, I'm Hansalrl2 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Web+Developer+from+Indonesia;24+Tahun+%7C+Semarang%2C+Jawa+Tengah;Belajar+Hal+Baru+Tiap+Hari" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/-Portfolio-00D9FF?style=for-the-badge&logo=todoist&logoColor=white" /></a>
-  <a href="mailto:hansalrl@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/628974152000"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-</p>
+**WhatsApp Bot Developer** · **Node.js & JavaScript Enthusiast** · **Open-Source Builder**
 
 ---
 
-## 🧑‍💻 Tentang Saya
+## 🧑‍💻 About Me
 
-Developer bot WhatsApp asal Semarang, Jawa Tengah. Udah bikin dan maintain bot WhatsApp sejak 2016 sampai sekarang, sambil terus eksplorasi teknologi web lainnya.
+I build and maintain **WhatsApp bots** since 2016 — from simple auto-replies to full-scale automation systems. I also explore web technologies and open-source tools on the side.
 
-- 🔭 Lagi kerjain: `[isi project yang lagi dikerjakan]`
-- 🌱 Lagi belajar: `[isi skill/teknologi yang lagi dipelajari]`
-- 💬 Tanya aku soal: Bot WhatsApp, Node.js, JavaScript
-- 📫 Cara hubungi: hansalrl@gmail.com
+- 🔭 Currently working on: **[your current project]**
+- 🌱 Currently learning: **[your current skill/tech]**
+- 💬 Ask me about: **WhatsApp Bot, Node.js, JavaScript**
+- 📫 Reach me at: **[hansalrl@gmail.com](mailto:hansalrl@gmail.com)**
+- 🌐 Website: **[hansalrl.zone.id](https://hansalrl.zone.id/)**
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,react,html,css,bootstrap,py,django,mysql,mongodb,git,github&theme=dark" />
-</p>
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,html,css,react,mysql,mongodb,git,github,linux,bash)](https://skillicons.dev)
 
-> Bahasa di atas otomatis "kedeteksi" lewat statistik repo — kalau kamu nambah proyek baru dengan bahasa lain, chart di bawah bakal ikut update sendiri.
+> The language chart above updates automatically based on repository statistics. Add new projects with different languages and the chart will reflect them over time.
 
 ---
 
-## 🐍 Animasi Aktivitas Semua Repository
+## 📊 GitHub Stats & Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hansalrl2&show_icons=true&theme=radical&hide_title=true)](https://github.com/Hansalrl2)
 
-> 🎮 Ular ini "memakan" kotak-kotak kontribusi dari **semua commit di semua repository kamu** — bukan gambar statis, ini auto-generate ulang tiap hari lewat GitHub Actions. Setup: taruh file `snake.yml` (sudah kusiapkan) di `.github/workflows/` repo `Hansalrl2/Hansalrl2`, lalu jalankan sekali di tab Actions.
+[![GitHub Streak](https://streak-stats.demolab.com?user=Hansalrl2&theme=radical&hide_border=true)](https://github.com/Hansalrl2)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hansalrl2&layout=compact&theme=radical&hide_title=true)](https://github.com/Hansalrl2)
+
+> Streak shows how long I've been coding without gaps — total contributions, current streak, and longest streak update automatically with every commit.
 
 ---
 
-## 🏆 Achievement Asli GitHub
+## 🐍 Contribution Snake
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/metrics.plugin.achievements.svg" alt="GitHub Achievements" />
-</p>
+[![Snake animation](https://raw.githubusercontent.com/Hansalrl2/Hansalrl2/output/snake.svg)](https://github.com/Hansalrl2)
 
-> Ini adalah badge **achievement asli** dari tab Achievements profil kamu (Pull Shark, Quickdraw, dll — kalau sudah ada). GitHub belum punya API publik untuk ini, jadi butuh GitHub Action `lowlighter/metrics` (file `achievements.yml` sudah kusiapkan) + 1 Personal Access Token dengan scope `read:user`. Kalau belum punya achievement apapun, badge ini akan kosong sampai kamu dapat salah satunya secara natural dari aktivitas GitHub.
+> The snake "eats" contribution cells from **all commits across all repositories** — auto-regenerated daily via GitHub Actions.
 
 ---
 
-## 📊 GitHub Stats & Aktivitas
+## 🏆 Achievements
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hansalrl2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hansalrl2&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+[![Achievements](https://github-profile-trophy.vercel.app/?username=Hansalrl2&theme=radical&no-frame=true&row=1&column=6)](https://github.com/Hansalrl2)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hansalrl2&theme=tokyonight&hide_border=true" />
-</p>
-
-> 🔥 **Streak di atas nunjukin berapa lama kamu aktif ngoding tanpa putus** — total kontribusi, current streak, dan longest streak, semuanya auto-update tiap ada commit baru.
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hansalrl2&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-> 📈 Grafik ini adalah **aktivitas commit harian** di semua repository kamu selama setahun terakhir.
+> Authentic GitHub achievements from your profile tab. Requires the `lowlighter/metrics` action + a Personal Access Token with `read:user` scope.
 
 ---
 
-## 🗓️ Timeline Perjalanan Belajar
+## 📅 Learning Timeline
 
-> Ganti tiap baris di bawah dengan riwayat asli kamu — format tahun lalu deskripsi singkat.
-
-| Tahun | Milestone |
-|---|---|
-| 2014 | Mulai belajar HTML, CSS, dan dasar pemrograman |
-| 2015 | Belajar JavaScript dan mulai bikin project sederhana |
-| 2015 | Belajar Node.js, Express, dan database MySQL/MongoDB |
-| 2016 | Mulai membangun bot WhatsApp — titik awal perjalanan coding serius |
-| 2016 | Mulai belajar React dan bikin project full-stack pertama |
-| 2017 | Aktif ngerjain freelance / project pribadi |
-| 2016–Sekarang | Terus mengembangkan & memaintain bot WhatsApp secara berkelanjutan |
+| Year | Milestone |
+|------|-----------|
+| 2014 | Started learning HTML, CSS, and programming fundamentals |
+| 2015 | Learned JavaScript and built first simple projects |
+| 2015 | Learned Node.js, Express, and MySQL/MongoDB |
+| 2016 | Started building WhatsApp bots — the beginning of serious coding |
+| 2016 | Learned React and built first full-stack project |
+| 2017 | Actively working on freelance / personal projects |
+| 2016–Present | Continuously developing & maintaining WhatsApp bots |
 
 ---
 
-## 🏆 Trophy
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hansalrl2&theme=tokyonight&margin-w=15&no-bg=true&row=1" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Hansalrl2/prabayarh2h-serpul-test">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=prabayarh2h-serpul-test&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Hansalrl2/portofolio-base">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hansalrl2&repo=portofolio-base&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+| Project | Description |
+|---------|-------------|
+| **[ClipForge Studio](https://github.com/Hansalrl2/clipforge-studio)** | 100% free, open-source (AGPLv3), serverless on-device creator studio — runs on Android Termux, Windows, Linux, macOS, VPS, and Docker |
+| **[WhatsApp Bot](https://github.com/Hansalrl/whatsapp-bot)** | Automated WhatsApp bot for public use — reply messages automatically |
+| **[REST API](https://github.com/Hansalrl2/alexaapi)** | API documentation covering AI, downloader, tools, and search categories |
+| **[BlockLists](https://github.com/Hansalrl2/BlockLists)** | Advertisements, banners, widgets, push notifications, and more filter lists |
 
 ---
 
-## 📬 Hubungi Saya
+## 📫 Connect With Me
 
-<p align="center">
-  <a href="mailto:hansalrl@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/628974152000"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://hansalrl.zone.id/"><img src="https://img.shields.io/badge/-Website-00D9FF?style=for-the-badge&logo=todoist&logoColor=white" /></a>
-</p>
+[![Email](https://img.shields.io/badge/Email-hansalrl@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hansalrl@gmail.com)
+[![Website](https://img.shields.io/badge/Website-hansalrl.zone.id-000000?style=flat&logo=google-chrome&logoColor=white)](https://hansalrl.zone.id/)
+[![GitHub](https://img.shields.io/badge/GitHub-Hansalrl2-181717?style=flat&logo=github&logoColor=white)](https://github.com/Hansalrl2)
 
-<p align="center">
-  <img src="https://profile-counter.glitch.me/Hansalrl2/count.svg" alt="Visitor Count" />
-</p>
+---
 
-<p align="center"><i>⭐️ Terima kasih sudah mampir!</i></p>
+⭐️ **Thanks for stopping by!** Feel free to explore my repositories and reach out if you have any questions.
