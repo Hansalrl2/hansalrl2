@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:a78bfa,100:5eead4&height=210&section=header&text=Hi%2C%20I'm%20Hans!&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CV%20Hansalrl%20Digital%20Cloud%20(Since%202016)%20%7C%20XIHANZALIDCLIP&descAlignY=63&descSize=16" width="100%" alt="Hans Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08190f,48:193726,100:ec4899&height=210&section=header&text=Hi%2C%20I'm%20Hans!&fontSize=44&fontColor=fff3d6&animation=fadeIn&fontAlignY=38&desc=CV%20Hansalrl%20Digital%20Cloud%20(Since%202016)%20%7C%20XIHANZALIDCLIP&descAlignY=63&descSize=16" width="100%" alt="Hans Profile Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=5EEAD4&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%26+Bot+Engineer;Creator+of+ClipForge+Studio+%26+Vee+Store+Bot;Founder+of+CV+Hansalrl+Digital+Cloud;Play+7+Free+Games+at+hansalrl2.github.io!" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=F5B6D6&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%26+Bot+Engineer;Creator+of+ClipForge+Studio+%26+Vee+Store+Bot;Founder+of+CV+Hansalrl+Digital+Cloud;Explore+Universe+Hans+at+hansalrl2.github.io!" alt="Typing SVG"/>
 
 <br/>
 
-[![Website Resmi Sementara](https://img.shields.io/badge/WEBSITE%20RESMI-hansalrl2.github.io-f472b6?style=for-the-badge&logo=githubpages&logoColor=0f0b16)](https://hansalrl2.github.io/)
+[![Website Resmi](https://img.shields.io/badge/WEBSITE%20RESMI-hansalrl2.github.io-ec4899?style=for-the-badge&logo=githubpages&logoColor=fff3d6)](https://hansalrl2.github.io/)
 [![Sawer / Donasi](https://img.shields.io/badge/Sawer%20%2F%20Donasi-SociaBuzz-76C800?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://sociabuzz.com/xihanzalidclip)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hansalrl2&style=for-the-badge&color=a78bfa)](https://github.com/Hansalrl2)
+[![Profile Views](https://komarev.com/ghpvc/?username=Hansalrl2&style=for-the-badge&color=2d5a3d)](https://github.com/Hansalrl2)
 
 </div>
 
@@ -18,8 +18,8 @@
 
 ## <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="26" alt="Wave"/> Tentang Aku
 
-- 🚀 **Brand & Studio**: **CV Hansalrl Digital Cloud (Since 2016)** & **XIHANZALIDCLIP**
-- 🌐 **Website Resmi Sementara**: **[hansalrl2.github.io](https://hansalrl2.github.io/)** *(Cuaca dunia, jadwal sholat & kiblat, kalender Jawa, 7 mini-game, auto-sync karya, dan asisten AI)*
+- 🌸 **Brand & Studio**: **CV Hansalrl Digital Cloud (Since 2016)** & **XIHANZALIDCLIP**
+- 🌐 **Website Resmi Sementara**: **[hansalrl2.github.io](https://hansalrl2.github.io/)** *(Rumah resmi karya, cerita di balik layar, channel sosial media, serta ruang interaktif Hans)*
 - 📍 **Lokasi**: Central Java, Indonesia (`UTC+7 / WIB`)
 - 💻 **Fokus**: Bot WhatsApp & Telegram, PWA Lintas Terminal, Automasi Backend, Web Interaktif, dan Konten Kreatif
 - 📫 **Kontak Bisnis**: `hansalrldigitalcloud.id@gmail.com`
@@ -34,7 +34,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-hansalrl2.github.io-f472b6?style=for-the-badge&logo=googlechrome&logoColor=0f0b16)](https://hansalrl2.github.io/)
+[![Website](https://img.shields.io/badge/Website-hansalrl2.github.io-ec4899?style=for-the-badge&logo=googlechrome&logoColor=fff3d6)](https://hansalrl2.github.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-@xihanzalidclip-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@xihanzalidclip)
 [![TikTok](https://img.shields.io/badge/TikTok-@xihanzalidclip-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xihanzalidclip)
 [![Instagram](https://img.shields.io/badge/Instagram-@yoyocnkg-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yoyocnkg)
@@ -49,12 +49,12 @@
 
 ## 🚀 Project Unggulan & Bot Open-Source
 
-- **[hansalrl2.github.io](https://github.com/Hansalrl2/hansalrl2.github.io)** — Website resmi sementara interaktif dengan auto-sync GitHub, cuaca dunia, jadwal sholat & arah kiblat, kalender Jawa, 7 mini-game, dan proteksi keamanan berlapis.
-  [![Stars](https://img.shields.io/github/stars/Hansalrl2/hansalrl2.github.io?style=flat-square&color=f472b6)](https://github.com/Hansalrl2/hansalrl2.github.io)
+- **[hansalrl2.github.io](https://github.com/Hansalrl2/hansalrl2.github.io)** — Website resmi sementara interaktif bernuansa Emerald & Rose Blossom dengan auto-sync GitHub, sensor otomatis, cuaca dunia, jadwal sholat & kiblat, kalender Jawa & cek weton, tasbih digital, kalkulator zakat, mood harian, 9 mini-game, dan **enkripsi penuh + gerbang keamanan**.
+  [![Stars](https://img.shields.io/github/stars/Hansalrl2/hansalrl2.github.io?style=flat-square&color=ec4899)](https://github.com/Hansalrl2/hansalrl2.github.io)
 - **[ClipForge Studio](https://github.com/Hansalrl2/clipforge-studio)** — Creator studio & PWA on-device lintas terminal (Termux Android, Windows Terminal, Git Bash, macOS iTerm2, Linux Bash, iOS iSH/a-Shell) dengan 6-engine scraper & WA Sticker Audio builder.
-  [![Stars](https://img.shields.io/github/stars/Hansalrl2/clipforge-studio?style=flat-square&color=5eead4)](https://github.com/Hansalrl2/clipforge-studio)
+  [![Stars](https://img.shields.io/github/stars/Hansalrl2/clipforge-studio?style=flat-square&color=4c7a58)](https://github.com/Hansalrl2/clipforge-studio)
 - **[Vee Store Bot](https://github.com/Hansalrl2/veestorebot)** — Bot toko otomatis berkecepatan tinggi untuk transaksi digital & manajemen stok.
-  [![Stars](https://img.shields.io/github/stars/Hansalrl2/veestorebot?style=flat-square&color=a78bfa)](https://github.com/Hansalrl2/veestorebot)
+  [![Stars](https://img.shields.io/github/stars/Hansalrl2/veestorebot?style=flat-square&color=e88bb7)](https://github.com/Hansalrl2/veestorebot)
 - **[Chat Server](https://github.com/Hansalrl2/chat-server)** & **[Prabayar H2H](https://github.com/Hansalrl2/prabayarh2h-serpul-test)** — Server chat real-time WebSocket dan integrasi transaksi API H2H.
 - **[Portofolio Base](https://github.com/Hansalrl2/portofolio-base)** — Base web portofolio modern.
 
@@ -90,4 +90,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,50:a78bfa,100:f472b6&height=110&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,52:193726,100:08190f&height=110&section=footer" width="100%" alt="Footer"/>
